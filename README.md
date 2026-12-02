@@ -1,64 +1,43 @@
-<div align="center">
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:32CD32,100:2E2EFF&height=200&section=header&text=Abhinav%20Mishra&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" alt="Profile banner"></p>
+<p align="center"><img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3500&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Developer;CSE+Student+%7C+AI+%26+ML;Building+projects+and+practicing+DSA" alt="Animated intro"></p>
 
-# Hi 👋, I'm Abhinav Mishra
+### Software Developer · CSE Student · AI & ML · Student Entrepreneur
 
-### Software Developer | CSE Student (AI & ML Minor) | Student Entrepreneur
+B.Tech student at Lovely Professional University building full-stack applications and practical AI/ML projects. I’m practicing data structures and algorithms in Java and documenting the journey as I go.
 
-B.Tech student at Lovely Professional University, building full-stack apps and practical AI/ML projects.
+<p align="center"><a href="https://github.com/Abhinavmishra04"><img src="https://img.shields.io/badge/GitHub-Abhinavmishra04-181717?style=for-the-badge&logo=github" alt="GitHub"></a> <a href="https://github.com/Abhinavmishra04/LeetCode-journey"><img src="https://img.shields.io/badge/LeetCode-Journey-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a> <img src="https://komarev.com/ghpvc/?username=Abhinavmishra04&style=for-the-badge&color=blueviolet" alt="Profile views"></p>
 
-[![GitHub followers](https://img.shields.io/github/followers/Abhinavmishra04?label=Follow&style=social)](https://github.com/Abhinavmishra04)
-[![Profile views](https://komarev.com/ghpvc/?username=Abhinavmishra04&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/Abhinavmishra04)
+## 👨‍💻 About Me
+- 🎓 Computer Science and Engineering with an AI & ML minor at Lovely Professional University
+- 🧠 Interested in NLP, recommendation systems, computer vision, and applied AI
+- 💻 Building with Java, Python, JavaScript, React, Node.js, and Express
+- 🧩 Solved 160+ problems; my [LeetCode Journey](https://github.com/Abhinavmishra04/LeetCode-journey) tracks Java solutions
+- 🚀 Co-founded and help operate a student startup
+- 📍 Uttar Pradesh, India
 
-</div>
+## 🧰 Skills & Tools
+<p><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></p>
 
-## About me
+## 🚀 Featured Projects
+- [InterviewPrep Chatbot](https://github.com/Abhinavmishra04/InterviewPrep_chatbot) — practice chatbot with role-specific questions and answer feedback. Python · Streamlit · NLP
+- [Smart Expense Tracker](https://github.com/Abhinavmishra04/Smart-Expense-Tracker) — full-stack app with Gemini-powered spending insights. React · Node.js · Express
+- [Ezone — Electronics Store](https://github.com/Abhinavmishra04/Ezone) — responsive multi-page storefront. HTML · CSS · JavaScript
 
-- 🎓 Studying **Computer Science and Engineering (AI & ML minor)** at **Lovely Professional University**
-- 🔭 Building projects across **full-stack development, AI, and machine learning**
-- 🤖 Interested in **NLP, recommendation systems, computer vision, and applied AI**
-- 🧩 Practicing data structures and algorithms; solved **160+ problems** across coding platforms
-- 🚀 Co-founded and help operate a student startup alongside my studies
-- 📍 Based in **Uttar Pradesh, India**
+## 🤝 Connect
+<p><a href="https://www.linkedin.com/in/abhinav-mishra-06078433a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://github.com/Abhinavmishra04"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"></a></p>
 
-## Featured projects
+## 📊 GitHub Stats
+<p align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhinavmishra04&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhinavmishra04&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhinavmishra04&theme=tokyonight&hide_border=true" alt="Contribution streak"></p>
+<p align="center"><img src="https://github-trophies.vercel.app/?username=Abhinavmishra04&theme=radical&no-frame=true&no-bg=true&margin-w=4&title=MultiLanguage,Commits,Stars,Repositories,Followers,Issues&row=1&column=6" alt="GitHub trophies"></p>
 
-### [InterviewPrep Chatbot](https://github.com/Abhinavmishra04/InterviewPrep_chatbot)
-A Streamlit interview practice chatbot with role-specific questions, answer feedback, session history, topic selection, and difficulty controls.
+## 🐍 Contribution Snake
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhinavmishra04/Abhinavmishra04/output/github-contribution-grid-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abhinavmishra04/Abhinavmishra04/output/github-contribution-grid-snake.svg"><img alt="Contribution snake" src="https://raw.githubusercontent.com/Abhinavmishra04/Abhinavmishra04/output/github-contribution-grid-snake.svg"></picture>
 
-`Python` `Streamlit` `NLP` `LLM API` `REST APIs`
+## 👾 Pac-Man Contributions
+<p align="center"><img src="https://raw.githubusercontent.com/Abhinavmishra04/Abhinavmishra04/output/pacman-contribution-graph.svg" alt="Pac-Man contribution graph"></p>
 
-### [Smart Expense Tracker](https://github.com/Abhinavmishra04/Smart-Expense-Tracker)
-A full-stack expense tracker with a React frontend, Node.js/Express backend, and Gemini-powered spending insights.
+## 🌈 3D Contributions
+<p align="center"><img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"></p>
 
-`React` `JavaScript` `Node.js` `Express` `Gemini API`
-
-### [Ezone - Electronics Store](https://github.com/Abhinavmishra04/Ezone)
-A responsive, multi-page electronics storefront with product browsing, category pages, and a login flow.
-
-`HTML` `CSS` `JavaScript`
-
-## Languages and tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-## Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinav-mishra-06078433a)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhinavmishra04)
-
-## GitHub stats
-
-[![Abhinav's GitHub stats](https://github-readme-stats.vercel.app/api?username=Abhinavmishra04&show_icons=true&theme=dark)](https://github.com/Abhinavmishra04)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abhinavmishra04&layout=compact&theme=dark)](https://github.com/Abhinavmishra04)
-[![GitHub Streak](https://streak-stats.demolab.com?user=Abhinavmishra04&theme=dark)](https://github.com/Abhinavmishra04)
-
+<p align="center"><b>Thanks for visiting my profile! 🙏</b></p>
