@@ -4,7 +4,6 @@
 ### Software Developer · CSE Student · AI & ML · Student Entrepreneur
 
 B.Tech student at Lovely Professional University building full-stack applications and practical AI/ML projects. I’m practicing data structures and algorithms in Java and documenting the journey as I go.
-
 <p align="center"><a href="https://github.com/Abhinavmishra04"><img src="https://img.shields.io/badge/GitHub-Abhinavmishra04-181717?style=for-the-badge&logo=github" alt="GitHub"></a> <a href="https://github.com/Abhinavmishra04/LeetCode-journey"><img src="https://img.shields.io/badge/LeetCode-Journey-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a> <a href="https://github.com/Abhinavmishra04/LeetCode-journey/actions/workflows/daily-streak-reminder.yml"><img src="https://img.shields.io/badge/DSA-streak%20automation-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="Daily DSA streak automation"></a> <img src="https://komarev.com/ghpvc/?username=Abhinavmishra04&style=for-the-badge&color=blueviolet" alt="Profile views"></p>
 
 ## 👨‍💻 About Me
